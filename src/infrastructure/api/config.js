@@ -1,0 +1,1 @@
+export const API_KEY="PON_TU_API_KEY_AQUI";
